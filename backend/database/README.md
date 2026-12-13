@@ -1,0 +1,1 @@
+Import schema.sql before seed.sql. Run backend\bin\create-admin.php from PHP CLI after importing; it replaces the seed administrator password with a password_hash() value from FINMANAGER_ADMIN_PASSWORD. See ../README.md for XAMPP setup.

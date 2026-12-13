@@ -1,0 +1,1 @@
+.entity-card{padding:0}.entity-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px}.entity-toolbar .form-control{max-width:280px}.history-block{margin-bottom:16px}.history-block h3{font-size:14px}@media(max-width:760px){.entity-toolbar{align-items:stretch;flex-direction:column}.entity-toolbar .form-control{max-width:none}}

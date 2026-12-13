@@ -1,0 +1,12 @@
+Options -Indexes
+<IfModule !php_module>
+ <FilesMatch "\.php$">
+  Require all denied
+ </FilesMatch>
+</IfModule>
+<FilesMatch "^(README\.md|backend\.md|frontend\.md|composer\.(json|lock)|phpunit\.xml|.*\.log)$">
+ Require all denied
+</FilesMatch>
+<Files ".env">
+ Require all denied
+</Files>
